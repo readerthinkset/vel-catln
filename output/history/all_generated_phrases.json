@@ -19326,7 +19326,28 @@
       "transliteration": "No estàs sol, continua endavant",
       "category": "Hope",
       "generated_at": "2026-11-29T11:43:34.608906"
+    },
+    {
+      "english": "At dawn, we’ll leave quietly.",
+      "catalan": "A trenc d’alba, marxarem en silenci.",
+      "transliteration": "A trenc de alba, marxarem en silenci",
+      "category": "Time",
+      "generated_at": "2026-11-29T18:29:23.398098"
+    },
+    {
+      "english": "We’ll catch up, this evening.",
+      "catalan": "Ens veurem aquesta tarda.",
+      "transliteration": "Ens veurem aquesta tarda",
+      "category": "Time",
+      "generated_at": "2026-11-29T18:29:23.398115"
+    },
+    {
+      "english": "Let’s meet at sunset, if possible.",
+      "catalan": "Molt bé, ens veiem quan es faci fosc.",
+      "transliteration": "Mol bé, ens veiem quan es faci fosc",
+      "category": "Time",
+      "generated_at": "2026-11-29T18:29:23.398117"
     }
   ],
-  "last_updated": "2026-11-29T11:43:34.608907"
+  "last_updated": "2026-11-29T18:29:23.398119"
 }
