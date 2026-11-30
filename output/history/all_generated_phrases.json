@@ -19347,7 +19347,28 @@
       "transliteration": "Mol bé, ens veiem quan es faci fosc",
       "category": "Time",
       "generated_at": "2026-11-29T18:29:23.398117"
+    },
+    {
+      "english": "It’s drizzling, but only lightly now.",
+      "catalan": "Fa una calerina, però lleu ara.",
+      "transliteration": "Fa una ka-leri-na, pero lleu ara",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:05:03.160894"
+    },
+    {
+      "english": "The wind is picking up fast.",
+      "catalan": "El vent va augmentant ràpidament.",
+      "transliteration": "El vent va au-men-tant ra-pi-da-ment",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:05:03.160910"
+    },
+    {
+      "english": "The rain has stopped, thankfully.",
+      "catalan": "Ja ha parat de ploure, per sort.",
+      "transliteration": "Ja ha pa-rat de plou-re, per sort",
+      "category": "Weather",
+      "generated_at": "2026-11-30T03:05:03.160913"
     }
   ],
-  "last_updated": "2026-11-29T18:29:23.398119"
+  "last_updated": "2026-11-30T03:05:03.160914"
 }
