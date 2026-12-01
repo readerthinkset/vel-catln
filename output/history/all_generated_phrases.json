@@ -19410,7 +19410,28 @@
       "transliteration": "Tas-ta la fi-deu-à, mi-ra com surt el so-ka-rat.",
       "category": "Culture",
       "generated_at": "2026-11-30T23:05:57.675354"
+    },
+    {
+      "english": "Turn it off, then back on.",
+      "catalan": "Torna-ho a engegar, primer apaga-ho.",
+      "transliteration": "Torna-ho a engegar, primer apaga-ho.",
+      "category": "Technology",
+      "generated_at": "2026-12-01T10:29:37.215482"
+    },
+    {
+      "english": "I forgot my password, help me.",
+      "catalan": "He oblidat la contrasenya, ajuda'm.",
+      "transliteration": "He oblidat la contrasenya, ajuda'm.",
+      "category": "Technology",
+      "generated_at": "2026-12-01T10:29:37.215495"
+    },
+    {
+      "english": "Log out now, to stay safe.",
+      "catalan": "Tanca la sessió ara, per estar segur.",
+      "transliteration": "Tanca la sessió ara, per estar segur.",
+      "category": "Technology",
+      "generated_at": "2026-12-01T10:29:37.215497"
     }
   ],
-  "last_updated": "2026-11-30T23:05:57.675356"
+  "last_updated": "2026-12-01T10:29:37.215499"
 }
