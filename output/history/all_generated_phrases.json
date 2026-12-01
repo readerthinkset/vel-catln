@@ -19431,7 +19431,28 @@
       "transliteration": "Tanca la sessió ara, per estar segur.",
       "category": "Technology",
       "generated_at": "2026-12-01T10:29:37.215497"
+    },
+    {
+      "english": "I’m feeling calm, for once.",
+      "catalan": "Em sento tranquil, per fi.",
+      "transliteration": "Em sento tran-quil, per fi",
+      "category": "Feelings",
+      "generated_at": "2026-12-01T20:45:03.617124"
+    },
+    {
+      "english": "My chest feels lighter right now.",
+      "catalan": "Ara em fa menys pes al pit.",
+      "transliteration": "A-ra em fa menys pes al pit",
+      "category": "Feelings",
+      "generated_at": "2026-12-01T20:45:03.617138"
+    },
+    {
+      "english": "I feel secure, everything’s under control.",
+      "catalan": "Em sento segur, tot està sota control.",
+      "transliteration": "Em sento se-gur, tot està so-ta con-trol",
+      "category": "Feelings",
+      "generated_at": "2026-12-01T20:45:03.617140"
     }
   ],
-  "last_updated": "2026-12-01T10:29:37.215499"
+  "last_updated": "2026-12-01T20:45:03.617142"
 }
