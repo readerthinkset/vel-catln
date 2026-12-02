@@ -19452,7 +19452,28 @@
       "transliteration": "Em sento se-gur, tot està so-ta con-trol",
       "category": "Feelings",
       "generated_at": "2026-12-01T20:45:03.617140"
+    },
+    {
+      "english": "I’m studying Catalan after work, today.",
+      "catalan": "Estudio català després de la feina, avui.",
+      "transliteration": "Es-TU-di-o ka-TA-lan des-prés de la FEI-na, a-vui",
+      "category": "Education",
+      "generated_at": "2026-12-02T07:31:30.318932"
+    },
+    {
+      "english": "Can you say that again, please?",
+      "catalan": "Ho pots repetir, si us plau?",
+      "transliteration": "Ho pots re-pe-TIR, si us plau",
+      "category": "Education",
+      "generated_at": "2026-12-02T07:31:30.318946"
+    },
+    {
+      "english": "I like how this sounds in Catalan.",
+      "catalan": "M’agrada com sona en català.",
+      "transliteration": "Ma-GRA-da com SO-na en ka-TA-lan",
+      "category": "Education",
+      "generated_at": "2026-12-02T07:31:30.318947"
     }
   ],
-  "last_updated": "2026-12-01T20:45:03.617142"
+  "last_updated": "2026-12-02T07:31:30.318949"
 }
