@@ -19494,7 +19494,28 @@
       "transliteration": "Revisem-ho una vegada més, ràpid.",
       "category": "Work",
       "generated_at": "2026-12-02T17:12:32.888438"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "catalan": "On puc comprar una targeta SIM?",
+      "transliteration": "On puc comprar una targeta SIM?",
+      "category": "Travel",
+      "generated_at": "2026-12-03T01:54:27.342686"
+    },
+    {
+      "english": "Is there a good café around here?",
+      "catalan": "Hi ha algun bon cafè a prop?",
+      "transliteration": "Hi ha algun bon cafè a prop?",
+      "category": "Travel",
+      "generated_at": "2026-12-03T01:54:27.342698"
+    },
+    {
+      "english": "What’s the best way to get there?",
+      "catalan": "Quina és la millor manera d’arribar-hi?",
+      "transliteration": "Quina és la millor manera d’arribar-hi?",
+      "category": "Travel",
+      "generated_at": "2026-12-03T01:54:27.342700"
     }
   ],
-  "last_updated": "2026-12-02T17:12:32.888440"
+  "last_updated": "2026-12-03T01:54:27.342702"
 }
