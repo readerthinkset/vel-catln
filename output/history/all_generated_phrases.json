@@ -19557,7 +19557,28 @@
       "transliteration": "Digues-ho com puguis, i continua.",
       "category": "Motivation",
       "generated_at": "2026-12-03T21:19:14.519708"
+    },
+    {
+      "english": "A kitten climbs onto the couch.",
+      "catalan": "Un gatet puja al sofà.",
+      "transliteration": "Un ga-tet pu-ja al so-fa",
+      "category": "Animals",
+      "generated_at": "2026-12-04T04:03:46.487194"
+    },
+    {
+      "english": "The owl blinks quietly in the dark.",
+      "catalan": "El mussol parpelleja tranquil·lament a la foscor.",
+      "transliteration": "El mus-sol par-pel-e-ja tran-qui-lA-ment a la fosc-or",
+      "category": "Animals",
+      "generated_at": "2026-12-04T04:03:46.487205"
+    },
+    {
+      "english": "A raccoon rummages through the trash.",
+      "catalan": "Un mapache remena les escombraries.",
+      "transliteration": "Un ma-pa-che re-me-na les es-com-br-a-ries",
+      "category": "Animals",
+      "generated_at": "2026-12-04T04:03:46.487207"
     }
   ],
-  "last_updated": "2026-12-03T21:19:14.519710"
+  "last_updated": "2026-12-04T04:03:46.487209"
 }
