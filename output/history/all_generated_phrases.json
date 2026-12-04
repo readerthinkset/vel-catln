@@ -19599,7 +19599,28 @@
       "transliteration": "Vas millorant, konversa rere konversa.",
       "category": "Strength",
       "generated_at": "2026-12-04T10:54:18.893249"
+    },
+    {
+      "english": "Great job, keep going—you're almost there.",
+      "catalan": "Molt bé, segueix, ja gairebé hi ets.",
+      "transliteration": "Molt bé, segueix, ja gairebé hi ets.",
+      "category": "Success",
+      "generated_at": "2026-12-04T18:39:36.806133"
+    },
+    {
+      "english": "You’ve got this, say it again.",
+      "catalan": "Tu pots, digues-ho una altra vegada.",
+      "transliteration": "Tu pots, digues-ho una altra vegada.",
+      "category": "Success",
+      "generated_at": "2026-12-04T18:39:36.806147"
+    },
+    {
+      "english": "Small effort today, big progress tomorrow.",
+      "catalan": "Una mica avui, molt demà.",
+      "transliteration": "Una mica avui, molt demà.",
+      "category": "Success",
+      "generated_at": "2026-12-04T18:39:36.806148"
     }
   ],
-  "last_updated": "2026-12-04T10:54:18.893250"
+  "last_updated": "2026-12-04T18:39:36.806151"
 }
