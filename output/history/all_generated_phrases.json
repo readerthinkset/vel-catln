@@ -19662,7 +19662,28 @@
       "transliteration": "Digueu gràcies, i ho canvia tot.",
       "category": "Positive Life",
       "generated_at": "2026-12-05T11:41:41.942960"
+    },
+    {
+      "english": "I’m sorry, and I let it go.",
+      "catalan": "Ho sento, i ho deixo anar.",
+      "transliteration": "Ho sen-to, i ho dei-xo a-nar.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T18:36:30.043195"
+    },
+    {
+      "english": "Can we move forward, together?",
+      "catalan": "Podem seguir endavant, junts?",
+      "transliteration": "Po-dem se-guir en-dà-van, junts?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T18:36:30.043207"
+    },
+    {
+      "english": "Thanks for your apology, it helps.",
+      "catalan": "Gràcies per la teva disculpa, ajuda.",
+      "transliteration": "Grà-cies per la te-va dis-cu-lpa, a-yu-da.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T18:36:30.043208"
     }
   ],
-  "last_updated": "2026-12-05T11:41:41.942962"
+  "last_updated": "2026-12-05T18:36:30.043210"
 }
