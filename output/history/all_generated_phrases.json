@@ -19704,7 +19704,28 @@
       "transliteration": "Ei, és un plaer conèixer-te.",
       "category": "Greetings",
       "generated_at": "2026-12-06T02:56:19.683872"
+    },
+    {
+      "english": "Be patient, it will settle down.",
+      "catalan": "Sigues pacient, ja s’assentarà.",
+      "transliteration": "Sigues pacient, ja sassentarà",
+      "category": "Patience",
+      "generated_at": "2026-12-06T11:38:05.142473"
+    },
+    {
+      "english": "Take your time, don’t rush it.",
+      "catalan": "Pren-t’ho amb calma, no t’afanyis.",
+      "transliteration": "Pren-t’ho amb calma, no t’afanyis",
+      "category": "Patience",
+      "generated_at": "2026-12-06T11:38:05.142486"
+    },
+    {
+      "english": "Nothing changes overnight, keep going.",
+      "catalan": "No canvia tot d’un dia, continua.",
+      "transliteration": "No canvia tot d’un dia, continua",
+      "category": "Patience",
+      "generated_at": "2026-12-06T11:38:05.142488"
     }
   ],
-  "last_updated": "2026-12-06T02:56:19.683874"
+  "last_updated": "2026-12-06T11:38:05.142489"
 }
