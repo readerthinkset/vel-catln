@@ -19683,7 +19683,28 @@
       "transliteration": "Grà-cies per la te-va dis-cu-lpa, a-yu-da.",
       "category": "Forgiveness",
       "generated_at": "2026-12-05T18:36:30.043208"
+    },
+    {
+      "english": "Hi there, how are you doing?",
+      "catalan": "Ei, com estàs?",
+      "transliteration": "Ei, com estàs?",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T02:56:19.683854"
+    },
+    {
+      "english": "Good to see you today.",
+      "catalan": "Que bé veure't avui.",
+      "transliteration": "Que bé veure't avui.",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T02:56:19.683870"
+    },
+    {
+      "english": "Hey, nice to meet you, really.",
+      "catalan": "Ei, és un plaer conèixer-te.",
+      "transliteration": "Ei, és un plaer conèixer-te.",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T02:56:19.683872"
     }
   ],
-  "last_updated": "2026-12-05T18:36:30.043210"
+  "last_updated": "2026-12-06T02:56:19.683874"
 }
