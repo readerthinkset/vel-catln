@@ -19788,7 +19788,28 @@
       "transliteration": "Ho te-níu u-na mi-ca menys pi-cant?",
       "category": "Restaurant",
       "generated_at": "2026-12-07T12:58:11.507795"
+    },
+    {
+      "english": "That melody feels warm and bright.",
+      "catalan": "Aquesta melodia em sona càlida i lluminosa.",
+      "transliteration": "Aqueesta melodia em sona kalidai lluminosa.",
+      "category": "Music",
+      "generated_at": "2026-12-07T23:32:14.640313"
+    },
+    {
+      "english": "The rhythm lifts my mood right away.",
+      "catalan": "El ritme em puja l'ànim de seguida.",
+      "transliteration": "El ritme em puja l'animm de seguida.",
+      "category": "Music",
+      "generated_at": "2026-12-07T23:32:14.640330"
+    },
+    {
+      "english": "Listen, the bass is everywhere tonight.",
+      "catalan": "Escolta, el baix ressona arreu aquesta nit.",
+      "transliteration": "Escola, el baix ressona arreu aquesta nit.",
+      "category": "Music",
+      "generated_at": "2026-12-07T23:32:14.640331"
     }
   ],
-  "last_updated": "2026-12-07T12:58:11.507797"
+  "last_updated": "2026-12-07T23:32:14.640333"
 }
