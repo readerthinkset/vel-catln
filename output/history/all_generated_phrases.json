@@ -19767,7 +19767,28 @@
       "transliteration": "Di-gues-ho més a poc a poc, si us plau.",
       "category": "Purpose",
       "generated_at": "2026-12-07T02:59:07.501899"
+    },
+    {
+      "english": "Could I get the bill, please?",
+      "catalan": "Em pot portar la factura, si us plau?",
+      "transliteration": "Em pot portar la fac-tu-ra, si us plau?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T12:58:11.507781"
+    },
+    {
+      "english": "What comes in the seafood platter?",
+      "catalan": "Què inclou el plat de marisc?",
+      "transliteration": "Qué in-clou el plat de ma-risc?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T12:58:11.507794"
+    },
+    {
+      "english": "Do you have this dish milder?",
+      "catalan": "Ho teniu una mica menys picant?",
+      "transliteration": "Ho te-níu u-na mi-ca menys pi-cant?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T12:58:11.507795"
     }
   ],
-  "last_updated": "2026-12-07T02:59:07.501900"
+  "last_updated": "2026-12-07T12:58:11.507797"
 }
