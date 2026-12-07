@@ -19746,7 +19746,28 @@
       "transliteration": "Em fas costat, si us plau",
       "category": "Love",
       "generated_at": "2026-12-06T18:28:48.445379"
+    },
+    {
+      "english": "I listen, then I try again.",
+      "catalan": "Escolto, després ho torno a provar.",
+      "transliteration": "EscoLto, des-prés ho tor-no a pro-var.",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T02:59:07.501884"
+    },
+    {
+      "english": "Help me understand that part.",
+      "catalan": "Ajudeu-me a entendre aquesta part.",
+      "transliteration": "Aju-deu-me a en-ten-dre aques-ta part.",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T02:59:07.501897"
+    },
+    {
+      "english": "Say it slower, please.",
+      "catalan": "Digues-ho més a poc a poc, si us plau.",
+      "transliteration": "Di-gues-ho més a poc a poc, si us plau.",
+      "category": "Purpose",
+      "generated_at": "2026-12-07T02:59:07.501899"
     }
   ],
-  "last_updated": "2026-12-06T18:28:48.445380"
+  "last_updated": "2026-12-07T02:59:07.501900"
 }
