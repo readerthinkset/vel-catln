@@ -19872,7 +19872,28 @@
       "transliteration": "Di-gues u-na fra-se, i res-pi-ra.",
       "category": "Growth",
       "generated_at": "2026-12-08T21:42:37.823181"
+    },
+    {
+      "english": "Can I get a table near the kitchen?",
+      "catalan": "Em pot posar una taula a prop?",
+      "transliteration": "Em pot posar una taula a prop?",
+      "category": "Food",
+      "generated_at": "2026-12-09T06:20:30.594303"
+    },
+    {
+      "english": "I’d like a simple salad, please.",
+      "catalan": "Em posen una amanida senzilla, si us plau.",
+      "transliteration": "Em posen una amanida senzilla, si us plau.",
+      "category": "Food",
+      "generated_at": "2026-12-09T06:20:30.594318"
+    },
+    {
+      "english": "Do you have vegetarian options today?",
+      "catalan": "Teniu opcions vegetarianes avui?",
+      "transliteration": "Teniu opcions vegetarianes avui?",
+      "category": "Food",
+      "generated_at": "2026-12-09T06:20:30.594320"
     }
   ],
-  "last_updated": "2026-12-08T21:42:37.823183"
+  "last_updated": "2026-12-09T06:20:30.594322"
 }
