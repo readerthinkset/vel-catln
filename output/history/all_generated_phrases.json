@@ -19914,7 +19914,28 @@
       "transliteration": "El món se’m fa més suau.",
       "category": "Joy",
       "generated_at": "2026-12-09T16:14:30.347200"
+    },
+    {
+      "english": "Right now, we should decide.",
+      "catalan": "Ara, hauríem de decidir.",
+      "transliteration": "A-ra, haurí-em de de-ci-dir",
+      "category": "Time",
+      "generated_at": "2026-12-10T00:33:18.631258"
+    },
+    {
+      "english": "Wait a second, please.",
+      "catalan": "Espera un segon, si us plau.",
+      "transliteration": "Es-pe-ra un se-gon, si-us-pla-u",
+      "category": "Time",
+      "generated_at": "2026-12-10T00:33:18.631270"
+    },
+    {
+      "english": "I can do it tomorrow.",
+      "catalan": "Ho puc fer demà.",
+      "transliteration": "Ho puc fer de-mà",
+      "category": "Time",
+      "generated_at": "2026-12-10T00:33:18.631272"
     }
   ],
-  "last_updated": "2026-12-09T16:14:30.347202"
+  "last_updated": "2026-12-10T00:33:18.631274"
 }
