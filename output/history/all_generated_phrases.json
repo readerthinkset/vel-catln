@@ -19935,7 +19935,28 @@
       "transliteration": "Ho puc fer de-mà",
       "category": "Time",
       "generated_at": "2026-12-10T00:33:18.631272"
+    },
+    {
+      "english": "Help, I think there's a fire.",
+      "catalan": "Ajuda, crec que hi ha un foc.",
+      "transliteration": "Ayuda, crec ke hi ha un fok.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:08:39.703745"
+    },
+    {
+      "english": "Stop, please, watch your step.",
+      "catalan": "Atura't, si us plau, vigila el peu.",
+      "transliteration": "Aturat, si us plau, vigila el peu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:08:39.703764"
+    },
+    {
+      "english": "Please call an ambulance right now.",
+      "catalan": "Si us plau, truqueu una ambulància ara.",
+      "transliteration": "Si us plau, truqueu una ambulanсиа ara.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:08:39.703766"
     }
   ],
-  "last_updated": "2026-12-10T00:33:18.631274"
+  "last_updated": "2026-12-10T10:08:39.703767"
 }
