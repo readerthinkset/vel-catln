@@ -19956,7 +19956,28 @@
       "transliteration": "Si us plau, truqueu una ambulanсиа ara.",
       "category": "Emergency",
       "generated_at": "2026-12-10T10:08:39.703766"
+    },
+    {
+      "english": "Breathe slowly, stand tall, relax.",
+      "catalan": "Respira lentament, posa't dret, relaxa't.",
+      "transliteration": "Res-pi-ra len-ta-ment, po-sa't dret, re-lak-sa't",
+      "category": "Balance",
+      "generated_at": "2026-12-10T17:54:59.993006"
+    },
+    {
+      "english": "Let your weight settle, then move.",
+      "catalan": "Deixa que el pes s'assenti, i mou-te.",
+      "transliteration": "Dei-xa que el pes s'as-sen-ti, i mou-te",
+      "category": "Balance",
+      "generated_at": "2026-12-10T17:54:59.993021"
+    },
+    {
+      "english": "Soft eyes, steady posture, calm mind.",
+      "catalan": "Ulls suaus, postura ferma, ment tranquil·la.",
+      "transliteration": "Ulls suaus, pos-tu-ra fer-ma, ment tran-qui-la",
+      "category": "Balance",
+      "generated_at": "2026-12-10T17:54:59.993023"
     }
   ],
-  "last_updated": "2026-12-10T10:08:39.703767"
+  "last_updated": "2026-12-10T17:54:59.993025"
 }
