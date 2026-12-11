@@ -19977,7 +19977,28 @@
       "transliteration": "Ulls suaus, pos-tu-ra fer-ma, ment tran-qui-la",
       "category": "Balance",
       "generated_at": "2026-12-10T17:54:59.993023"
+    },
+    {
+      "english": "I hope you enjoy the holiday, too.",
+      "catalan": "Espero que gaudeixis de les vacances també.",
+      "transliteration": "Espero que gaudeixis de les vacanÇes també",
+      "category": "Holidays",
+      "generated_at": "2026-12-11T03:01:02.583399"
+    },
+    {
+      "english": "Let’s have breakfast outside, slowly.",
+      "catalan": "Fem esmorzar fora, a poc a poc.",
+      "transliteration": "Fem esmorzar fora, a poc a poc",
+      "category": "Holidays",
+      "generated_at": "2026-12-11T03:01:02.583411"
+    },
+    {
+      "english": "We’re visiting family, it feels so nice.",
+      "catalan": "Visitem la família, fa molta il·lusió.",
+      "transliteration": "Visitem la família, fa molta il·lusió",
+      "category": "Holidays",
+      "generated_at": "2026-12-11T03:01:02.583413"
     }
   ],
-  "last_updated": "2026-12-10T17:54:59.993025"
+  "last_updated": "2026-12-11T03:01:02.583415"
 }
