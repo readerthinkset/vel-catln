@@ -20040,7 +20040,28 @@
       "transliteration": "Aquest rosa clar és tranquil i dolç",
       "category": "Colors",
       "generated_at": "2026-12-11T19:14:12.355655"
+    },
+    {
+      "english": "I open my eyes, slowly today.",
+      "catalan": "Obro els ulls, lentament avui.",
+      "transliteration": "O-bro elz ulls, len-ta-ment a-vui.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T03:01:11.569811"
+    },
+    {
+      "english": "I sit up, stretching my back.",
+      "catalan": "Em poso dret al llit, i estiro l’esquena.",
+      "transliteration": "Em po-so dret al lït, i es-ti-ro l’es-qu-en-a.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T03:01:11.569823"
+    },
+    {
+      "english": "I wash my face with cool water.",
+      "catalan": "Em rento la cara amb aigua fresca.",
+      "transliteration": "Em ren-to la ca-ra amb ai-gua fres-ca.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T03:01:11.569824"
     }
   ],
-  "last_updated": "2026-12-11T19:14:12.355657"
+  "last_updated": "2026-12-12T03:01:11.569825"
 }
