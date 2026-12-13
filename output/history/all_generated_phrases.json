@@ -20145,7 +20145,28 @@
       "transliteration": "Em SÈn-to a-gra-ÏT a-quí ma-teix a-ra",
       "category": "Happiness",
       "generated_at": "2026-12-13T09:25:44.595981"
+    },
+    {
+      "english": "Keep going, you’ve got this today.",
+      "catalan": "Segueix endavant, te’n surts avui.",
+      "transliteration": "Seguesix endavant, te’n surts avui",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T17:16:22.833952"
+    },
+    {
+      "english": "When it’s hard, stay with it.",
+      "catalan": "Quan sigui difícil, no ho deixis.",
+      "transliteration": "Quan sigui dificil, no ho deixis",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T17:16:22.833963"
+    },
+    {
+      "english": "Take your time, don’t rush the words.",
+      "catalan": "Pren-t’ho amb calma, no tinguis pressa.",
+      "transliteration": "Pren-t’ho amb calma, no tinguis pressa",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T17:16:22.833965"
     }
   ],
-  "last_updated": "2026-12-13T09:25:44.595983"
+  "last_updated": "2026-12-13T17:16:22.833967"
 }
