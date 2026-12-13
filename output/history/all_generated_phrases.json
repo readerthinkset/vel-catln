@@ -20103,7 +20103,28 @@
       "transliteration": "Un petit gest pot canviar-ho tot.",
       "category": "Kindness",
       "generated_at": "2026-12-12T17:55:05.246116"
+    },
+    {
+      "english": "Thank you, I feel so supported.",
+      "catalan": "Gràcies, em sento molt recolzat.",
+      "transliteration": "Gra-çies, em sen-to molt re-co-la-t",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T01:46:46.953699"
+    },
+    {
+      "english": "I’m thankful for your steady help.",
+      "catalan": "T’estic agraït pel teu suport constant.",
+      "transliteration": "Te-stic a-gra-ït pel teu su-port cons-tant",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T01:46:46.953712"
+    },
+    {
+      "english": "Your words calmed me right away.",
+      "catalan": "Les teves paraules m’han calmat de seguida.",
+      "transliteration": "Les te-ves pa-ra-ules m’han ca-lmat de se-gui-da",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T01:46:46.953714"
     }
   ],
-  "last_updated": "2026-12-12T17:55:05.246118"
+  "last_updated": "2026-12-13T01:46:46.953716"
 }
