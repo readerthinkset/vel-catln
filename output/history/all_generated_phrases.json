@@ -20124,7 +20124,28 @@
       "transliteration": "Les te-ves pa-ra-ules m’han ca-lmat de se-gui-da",
       "category": "Gratitude",
       "generated_at": "2026-12-13T01:46:46.953714"
+    },
+    {
+      "english": "I choose joy, and it stays.",
+      "catalan": "Trio l’alegria, i es queda.",
+      "transliteration": "TRio la-leGri-a, i es KA-sta",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T09:25:44.595964"
+    },
+    {
+      "english": "Good news makes my day brighter.",
+      "catalan": "Les bones notícies em fan brillar el dia.",
+      "transliteration": "Les BO-n(e)s no-ti-CHÍ-es em fan brI-llar el DI-a",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T09:25:44.595978"
+    },
+    {
+      "english": "I feel grateful, right here, now.",
+      "catalan": "Em sento agraït, aquí mateix, ara.",
+      "transliteration": "Em SÈn-to a-gra-ÏT a-quí ma-teix a-ra",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T09:25:44.595981"
     }
   ],
-  "last_updated": "2026-12-13T01:46:46.953716"
+  "last_updated": "2026-12-13T09:25:44.595983"
 }
