@@ -20208,7 +20208,28 @@
       "transliteration": "Seguim el camí entre l'herba alta",
       "category": "Nature",
       "generated_at": "2026-12-14T09:49:22.325687"
+    },
+    {
+      "english": "Do you have any homework today?",
+      "catalan": "Teniu deures avui?",
+      "transliteration": "Tie-nyou de-wes a-wui",
+      "category": "Education",
+      "generated_at": "2026-12-14T18:53:19.523487"
+    },
+    {
+      "english": "I need help understanding the grammar.",
+      "catalan": "Em cal ajuda per entendre la gramàtica.",
+      "transliteration": "Em cal a-joo per en-tendre la gra-ma-ti-ka",
+      "category": "Education",
+      "generated_at": "2026-12-14T18:53:19.523504"
+    },
+    {
+      "english": "Let’s review this lesson together.",
+      "catalan": "Repassarem aquesta lliçó junts.",
+      "transliteration": "Re-pa-sa-rem a-ques-ta lli-ço yunts",
+      "category": "Education",
+      "generated_at": "2026-12-14T18:53:19.523506"
     }
   ],
-  "last_updated": "2026-12-14T09:49:22.325689"
+  "last_updated": "2026-12-14T18:53:19.523508"
 }
