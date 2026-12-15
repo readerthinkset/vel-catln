@@ -20271,7 +20271,28 @@
       "transliteration": "Revisem el calendari junts si et va bé.",
       "category": "Work",
       "generated_at": "2026-12-15T15:55:17.173935"
+    },
+    {
+      "english": "How much is this, exactly?",
+      "catalan": "Quant costa això, exactament?",
+      "transliteration": "Quan kos-ta ai-xò, ex-ak-ta-ment?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T22:52:10.325477"
+    },
+    {
+      "english": "Do you have it in red?",
+      "catalan": "El teniu en vermell?",
+      "transliteration": "El te-niu en ver-mell?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T22:52:10.325494"
+    },
+    {
+      "english": "What’s the return policy here?",
+      "catalan": "Quina és la política de devolució?",
+      "transliteration": "Qui-na és la po-LÍ-ti-ka de de-vo-LU-ció?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T22:52:10.325496"
     }
   ],
-  "last_updated": "2026-12-15T15:55:17.173937"
+  "last_updated": "2026-12-15T22:52:10.325498"
 }
