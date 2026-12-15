@@ -20229,7 +20229,28 @@
       "transliteration": "Re-pa-sa-rem a-ques-ta lli-ço yunts",
       "category": "Education",
       "generated_at": "2026-12-14T18:53:19.523506"
+    },
+    {
+      "english": "Walk in, smell fresh bread and pastries.",
+      "catalan": "Entres, i fa olor de pa calent.",
+      "transliteration": "En-tres, i fa o-ror de pa ca-lent",
+      "category": "Culture",
+      "generated_at": "2026-12-15T07:17:31.166125"
+    },
+    {
+      "english": "Ask for a table, the terrace is full.",
+      "catalan": "Demana una taula, la terrassa és plena.",
+      "transliteration": "De-ma-na u-na tau-la, la ter-ras-sa és ple-na",
+      "category": "Culture",
+      "generated_at": "2026-12-15T07:17:31.166141"
+    },
+    {
+      "english": "Try the crema catalana, softly sweet.",
+      "catalan": "Prova la crema catalana, ben dolça.",
+      "transliteration": "Pro-va la cre-ma ca-ta-la-na, ben dol-sa",
+      "category": "Culture",
+      "generated_at": "2026-12-15T07:17:31.166143"
     }
   ],
-  "last_updated": "2026-12-14T18:53:19.523508"
+  "last_updated": "2026-12-15T07:17:31.166145"
 }
