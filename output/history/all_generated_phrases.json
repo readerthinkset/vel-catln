@@ -20250,7 +20250,28 @@
       "transliteration": "Pro-va la cre-ma ca-ta-la-na, ben dol-sa",
       "category": "Culture",
       "generated_at": "2026-12-15T07:17:31.166143"
+    },
+    {
+      "english": "Can you share the latest figures?",
+      "catalan": "Em pots compartir les últimes xifres?",
+      "transliteration": "Em pots compartir les ultimes xifres?",
+      "category": "Work",
+      "generated_at": "2026-12-15T15:55:17.173919"
+    },
+    {
+      "english": "Please send the agenda before noon.",
+      "catalan": "Envia, si us plau, l’ordre del dia abans del migdia.",
+      "transliteration": "Envia si us plau lorde del dia abans del migdia.",
+      "category": "Work",
+      "generated_at": "2026-12-15T15:55:17.173933"
+    },
+    {
+      "english": "Let’s check the timeline together.",
+      "catalan": "Revisem el calendari junts, si et va bé.",
+      "transliteration": "Revisem el calendari junts si et va bé.",
+      "category": "Work",
+      "generated_at": "2026-12-15T15:55:17.173935"
     }
   ],
-  "last_updated": "2026-12-15T07:17:31.166145"
+  "last_updated": "2026-12-15T15:55:17.173937"
 }
