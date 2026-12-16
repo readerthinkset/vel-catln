@@ -20355,7 +20355,28 @@
       "transliteration": "Qui-na és la ta-pa més de-ma-na-da",
       "category": "Restaurant",
       "generated_at": "2026-12-16T14:07:38.761953"
+    },
+    {
+      "english": "Restart your computer, it may fix it.",
+      "catalan": "Reinicia l’ordinador, pot solucionar-ho.",
+      "transliteration": "Rei-NISH-a l-or-di-na-dor, pot so-lo-sio-NAR-ho",
+      "category": "Technology",
+      "generated_at": "2026-12-16T19:46:40.411447"
+    },
+    {
+      "english": "Save the photo, it’s really important.",
+      "catalan": "Guarda la foto, és molt important.",
+      "transliteration": "Gwar-da la FO-to, és MOL-t im-por-TANT",
+      "category": "Technology",
+      "generated_at": "2026-12-16T19:46:40.411463"
+    },
+    {
+      "english": "Enable notifications, you’ll miss nothing.",
+      "catalan": "Activa les notificacions, no et perdràs res.",
+      "transliteration": "Ac-ti-va les no-ti-fi-KA-sions, no et per-dràs res",
+      "category": "Technology",
+      "generated_at": "2026-12-16T19:46:40.411466"
     }
   ],
-  "last_updated": "2026-12-16T14:07:38.761955"
+  "last_updated": "2026-12-16T19:46:40.411468"
 }
