@@ -20334,7 +20334,28 @@
       "transliteration": "Fes se-gui-ment de des-pe-ses, i veu-ràs fu-i-tes",
       "category": "Finance",
       "generated_at": "2026-12-16T09:41:54.603095"
+    },
+    {
+      "english": "I’d like a recommendation for tonight.",
+      "catalan": "Em recomanes alguna cosa per avui?",
+      "transliteration": "Em re-ko-ma-nes al-gu-na co-sa per a-vi",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T14:07:38.761924"
+    },
+    {
+      "english": "Is there something spicy on the menu?",
+      "catalan": "Hi ha algun plat una mica picant?",
+      "transliteration": "Hi ha al-gun plat u-na mi-ca pi-cant",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T14:07:38.761951"
+    },
+    {
+      "english": "What’s the most popular tapa here?",
+      "catalan": "Quina és la tapa més demanada?",
+      "transliteration": "Qui-na és la ta-pa més de-ma-na-da",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T14:07:38.761953"
     }
   ],
-  "last_updated": "2026-12-16T09:41:54.603096"
+  "last_updated": "2026-12-16T14:07:38.761955"
 }
