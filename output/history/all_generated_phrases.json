@@ -20313,7 +20313,28 @@
       "transliteration": "Fes u-na pau-za, des-prés de-ci-deix el se-güent pas",
       "category": "Patience",
       "generated_at": "2026-12-16T04:39:17.367706"
+    },
+    {
+      "english": "Save a little, every paycheck.",
+      "catalan": "Estalvia una mica, cada sou.",
+      "transliteration": "Es-tal-via u-na mi-ka, ca-da sou",
+      "category": "Finance",
+      "generated_at": "2026-12-16T09:41:54.603081"
+    },
+    {
+      "english": "Set up automatic transfers, stay consistent.",
+      "catalan": "Tria transferències automàtiques, mantén el ritme.",
+      "transliteration": "Triy-a trans-fe-rèn-cies au-to-mà-ti-ques, man-tén el ritme",
+      "category": "Finance",
+      "generated_at": "2026-12-16T09:41:54.603094"
+    },
+    {
+      "english": "Track spending, and you'll catch leaks.",
+      "catalan": "Fes seguiment de despeses, i veuràs fuites.",
+      "transliteration": "Fes se-gui-ment de des-pe-ses, i veu-ràs fu-i-tes",
+      "category": "Finance",
+      "generated_at": "2026-12-16T09:41:54.603095"
     }
   ],
-  "last_updated": "2026-12-16T04:39:17.367707"
+  "last_updated": "2026-12-16T09:41:54.603096"
 }
