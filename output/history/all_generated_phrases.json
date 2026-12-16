@@ -20292,7 +20292,28 @@
       "transliteration": "Qui-na és la po-LÍ-ti-ka de de-vo-LU-ció?",
       "category": "Shopping",
       "generated_at": "2026-12-15T22:52:10.325496"
+    },
+    {
+      "english": "Stay calm, you’ll handle it.",
+      "catalan": "Mantén la calma, te'n sortiràs.",
+      "transliteration": "Men-tén la CAL-ma, te'n sor-ti-rás",
+      "category": "Patience",
+      "generated_at": "2026-12-16T04:39:17.367691"
+    },
+    {
+      "english": "Take your time, respond thoughtfully.",
+      "catalan": "T’ho has de prendre amb calma i pensar bé.",
+      "transliteration": "To has de pren-dre amb CAL-mai pen-sar bé",
+      "category": "Patience",
+      "generated_at": "2026-12-16T04:39:17.367704"
+    },
+    {
+      "english": "Pause, then choose your next step.",
+      "catalan": "Fes una pausa, després decideix el següent pas.",
+      "transliteration": "Fes u-na pau-za, des-prés de-ci-deix el se-güent pas",
+      "category": "Patience",
+      "generated_at": "2026-12-16T04:39:17.367706"
     }
   ],
-  "last_updated": "2026-12-15T22:52:10.325498"
+  "last_updated": "2026-12-16T04:39:17.367707"
 }
