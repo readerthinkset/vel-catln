@@ -20418,7 +20418,28 @@
       "transliteration": "Dei-xa que la po-si-ti-vit t’o-rien-ti-i.",
       "category": "Positive Life",
       "generated_at": "2026-12-17T09:29:53.920869"
+    },
+    {
+      "english": "Hi there, I’m happy to meet you.",
+      "catalan": "Ei, em fa il·lusió conèixer-te.",
+      "transliteration": "Ei, em fa il·lusió conèixer-te.",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T16:13:55.814592"
+    },
+    {
+      "english": "Good to see you again, today.",
+      "catalan": "Què bé, et tornem a veure avui.",
+      "transliteration": "Què bé, et tornem a veure avui.",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T16:13:55.814607"
+    },
+    {
+      "english": "Nice to meet you, let’s chat.",
+      "catalan": "Encantat de saludar-te, parlem una estona.",
+      "transliteration": "Encantat de saludar-te, parlem una estona.",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T16:13:55.814608"
     }
   ],
-  "last_updated": "2026-12-17T09:29:53.920871"
+  "last_updated": "2026-12-17T16:13:55.814610"
 }
