@@ -20439,7 +20439,28 @@
       "transliteration": "Encantat de saludar-te, parlem una estona.",
       "category": "Greetings",
       "generated_at": "2026-12-17T16:13:55.814608"
+    },
+    {
+      "english": "Mum, my first calm in storms.",
+      "catalan": "Mare, el meu primer consol en dies difícils.",
+      "transliteration": "Ma-re, el meu pri-mer con-sol en dies di-fí-cils",
+      "category": "Family Terms",
+      "generated_at": "2026-12-18T01:09:42.698173"
+    },
+    {
+      "english": "Dad, you always find a way.",
+      "catalan": "Pare, sempre trobes una solució.",
+      "transliteration": "Pa-re, sem-pre tro-bes u-na so-lu-ció",
+      "category": "Family Terms",
+      "generated_at": "2026-12-18T01:09:42.698187"
+    },
+    {
+      "english": "My parents, teamwork in every moment.",
+      "catalan": "Els meus pares, equip a cada moment.",
+      "transliteration": "Els meus pa-res, e-quip a ca-da mo-ment",
+      "category": "Family Terms",
+      "generated_at": "2026-12-18T01:09:42.698189"
     }
   ],
-  "last_updated": "2026-12-17T16:13:55.814610"
+  "last_updated": "2026-12-18T01:09:42.698190"
 }
