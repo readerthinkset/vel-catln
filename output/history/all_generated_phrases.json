@@ -20544,7 +20544,28 @@
       "transliteration": "Fe-s’ho a poc a poc, i se-gueix.",
       "category": "Strength",
       "generated_at": "2026-12-19T09:00:47.007583"
+    },
+    {
+      "english": "Stay hopeful, even when it’s hard.",
+      "catalan": "Mantingues l'esperança, fins i tot quan costa.",
+      "transliteration": "Man-tingues l'es-pe-ran-ça, fins i tot quan kos-ta",
+      "category": "Hope",
+      "generated_at": "2026-12-19T15:20:30.591098"
+    },
+    {
+      "english": "Today can be better, little by little.",
+      "catalan": "Avui pot ser millor, a poc a poc.",
+      "transliteration": "A-vui pot ser mi-llor, a pok a pok",
+      "category": "Hope",
+      "generated_at": "2026-12-19T15:20:30.591110"
+    },
+    {
+      "english": "Keep going, one day at a time.",
+      "catalan": "Segueix endavant, dia a dia.",
+      "transliteration": "Se-gueix en-davant, di-a di-a",
+      "category": "Hope",
+      "generated_at": "2026-12-19T15:20:30.591112"
     }
   ],
-  "last_updated": "2026-12-19T09:00:47.007585"
+  "last_updated": "2026-12-19T15:20:30.591114"
 }
