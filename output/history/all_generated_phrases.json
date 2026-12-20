@@ -20607,7 +20607,28 @@
       "transliteration": "On vas a-U-i?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-20T09:10:59.501894"
+    },
+    {
+      "english": "Where should I catch the bus?",
+      "catalan": "On puc agafar l’autobús?",
+      "transliteration": "On puc agafar l’autobús?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:31:33.725299"
+    },
+    {
+      "english": "Is there a beach nearby?",
+      "catalan": "Hi ha una platja a prop?",
+      "transliteration": "Hi ha una platja a prop?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:31:33.725313"
+    },
+    {
+      "english": "What’s the quickest way to get there?",
+      "catalan": "Quina és la manera més ràpida d’arribar-hi?",
+      "transliteration": "Quina és la manera més ràpida d’arribar-hi?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T15:31:33.725314"
     }
   ],
-  "last_updated": "2026-12-20T09:10:59.501898"
+  "last_updated": "2026-12-20T15:31:33.725316"
 }
