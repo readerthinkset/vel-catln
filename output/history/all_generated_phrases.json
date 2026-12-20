@@ -20586,7 +20586,28 @@
       "transliteration": "FES-ho ah pok ah pok, es-koL-ta el SEN-tit",
       "category": "Motivation",
       "generated_at": "2026-12-20T00:22:10.332496"
+    },
+    {
+      "english": "Hi! What’s your name?",
+      "catalan": "Hola! Com et dius?",
+      "transliteration": "OH-la, com et Dís?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T09:10:59.501881"
+    },
+    {
+      "english": "Nice to meet you, really.",
+      "catalan": "Encantat de conèixer-te, de veritat.",
+      "transliteration": "En-kan-tat de kón-èi-she te, de ve-ri-tat",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T09:10:59.501892"
+    },
+    {
+      "english": "Where are you headed today?",
+      "catalan": "On vas avui?",
+      "transliteration": "On vas a-U-i?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-20T09:10:59.501894"
     }
   ],
-  "last_updated": "2026-12-20T00:22:10.332498"
+  "last_updated": "2026-12-20T09:10:59.501898"
 }
