@@ -1,6 +1,5 @@
 {
   "deck": [
-    "snow",
     "sunflower",
     "desert",
     "bamboo",
@@ -21,7 +20,8 @@
   ],
   "recent": [
     "mushroom",
-    "autumn"
+    "autumn",
+    "snow"
   ],
-  "updated": "2026-12-19T15:20:21.355001"
+  "updated": "2026-12-20T00:22:02.295700"
 }
