@@ -20628,7 +20628,28 @@
       "transliteration": "Quina és la manera més ràpida d’arribar-hi?",
       "category": "Travel",
       "generated_at": "2026-12-20T15:31:33.725314"
+    },
+    {
+      "english": "What time is it in Catalonia?",
+      "catalan": "Quina hora és a Catalunya?",
+      "transliteration": "Kina ora és a Katalunya",
+      "category": "Time",
+      "generated_at": "2026-12-21T00:53:31.192904"
+    },
+    {
+      "english": "Tell me the time, please.",
+      "catalan": "Digues-me l’hora, si us plau.",
+      "transliteration": "Digas-me l’ora, si us plau",
+      "category": "Time",
+      "generated_at": "2026-12-21T00:53:31.192918"
+    },
+    {
+      "english": "We’re meeting in ten minutes.",
+      "catalan": "Ens veiem d’aquí deu minuts.",
+      "transliteration": "Ens veurem d’aqui deu minuts",
+      "category": "Time",
+      "generated_at": "2026-12-21T00:53:31.192919"
     }
   ],
-  "last_updated": "2026-12-20T15:31:33.725316"
+  "last_updated": "2026-12-21T00:53:31.192921"
 }
