@@ -20712,7 +20712,28 @@
       "transliteration": "A-ques rit-me es en-ga-xós, ei!",
       "category": "Music",
       "generated_at": "2026-12-22T02:59:21.119958"
+    },
+    {
+      "english": "Go straight ahead, then turn right.",
+      "catalan": "Ves recte i després gira a la dreta.",
+      "transliteration": "Ves RE-ctei des-prés ji-RR a-la dre-ta",
+      "category": "Directions",
+      "generated_at": "2026-12-22T09:58:17.651953"
+    },
+    {
+      "english": "Walk two blocks, it’s on your left.",
+      "catalan": "Camina dos carrers, és a l’esquerra.",
+      "transliteration": "Ka-mi-na dos ka-RERS, es a l’es-KE-rra",
+      "category": "Directions",
+      "generated_at": "2026-12-22T09:58:17.651968"
+    },
+    {
+      "english": "Follow me, we’ll get there quickly.",
+      "catalan": "Vine amb mi, hi arribarem aviat.",
+      "transliteration": "VI-ne amB mi, hi ar-ri-ba-rem a-VI-at",
+      "category": "Directions",
+      "generated_at": "2026-12-22T09:58:17.651969"
     }
   ],
-  "last_updated": "2026-12-22T02:59:21.119960"
+  "last_updated": "2026-12-22T09:58:17.651971"
 }
