@@ -20691,7 +20691,28 @@
       "transliteration": "Pregunta kom s’espressa, si us plau.",
       "category": "Growth",
       "generated_at": "2026-12-21T19:40:04.337797"
+    },
+    {
+      "english": "I love this song, it feels alive.",
+      "catalan": "M'encanta aquesta cançó, és viva.",
+      "transliteration": "Men-kan-ta a-kesta can-so, es vi-va",
+      "category": "Music",
+      "generated_at": "2026-12-22T02:59:21.119942"
+    },
+    {
+      "english": "Can you turn it down a bit?",
+      "catalan": "Em podries baixar una mica el volum?",
+      "transliteration": "Em po-dri-es bai-xar u-na mi-ca el vo-lum",
+      "category": "Music",
+      "generated_at": "2026-12-22T02:59:21.119957"
+    },
+    {
+      "english": "That rhythm is catchy, wow.",
+      "catalan": "Aquest ritme és enganxós, ei!",
+      "transliteration": "A-ques rit-me es en-ga-xós, ei!",
+      "category": "Music",
+      "generated_at": "2026-12-22T02:59:21.119958"
     }
   ],
-  "last_updated": "2026-12-21T19:40:04.337800"
+  "last_updated": "2026-12-22T02:59:21.119960"
 }
