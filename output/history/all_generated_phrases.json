@@ -20733,7 +20733,28 @@
       "transliteration": "VI-ne amB mi, hi ar-ri-ba-rem a-VI-at",
       "category": "Directions",
       "generated_at": "2026-12-22T09:58:17.651969"
+    },
+    {
+      "english": "My back aches from the long walk.",
+      "catalan": "La meva esquena em fa mal després de caminar.",
+      "transliteration": "La meva esquena em fa mal després de caminar",
+      "category": "Body Parts",
+      "generated_at": "2026-12-22T17:22:42.831617"
+    },
+    {
+      "english": "His chest rises with every deep breath.",
+      "catalan": "El seu pit puja amb cada respiració profunda.",
+      "transliteration": "El seu pit puja amb cada respiració profunda",
+      "category": "Body Parts",
+      "generated_at": "2026-12-22T17:22:42.831631"
+    },
+    {
+      "english": "Her stomach growls when she's hungry.",
+      "catalan": "La seva panxa fa panxolins quan té gana.",
+      "transliteration": "La seva panxa fa panxolins quan té gana",
+      "category": "Body Parts",
+      "generated_at": "2026-12-22T17:22:42.831633"
     }
   ],
-  "last_updated": "2026-12-22T09:58:17.651971"
+  "last_updated": "2026-12-22T17:22:42.831635"
 }
