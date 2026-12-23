@@ -20775,7 +20775,28 @@
       "transliteration": "Un ocell gira al damunt, cridant.",
       "category": "Nature",
       "generated_at": "2026-12-23T01:56:10.964005"
+    },
+    {
+      "english": "Let’s have a leisurely stroll today.",
+      "catalan": "Fem una passejada tranquil·la avui.",
+      "transliteration": "Fem una pasejada tranquil·la avui.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T09:44:27.285180"
+    },
+    {
+      "english": "Do you want to try a vermut?",
+      "catalan": "Vols provar un vermut?",
+      "transliteration": "Vols provar un bermut?",
+      "category": "Culture",
+      "generated_at": "2026-12-23T09:44:27.285196"
+    },
+    {
+      "english": "They make great cheese here.",
+      "catalan": "Aquí fan un formatge boníssim.",
+      "transliteration": "Aquí fan un formatge boníssim.",
+      "category": "Culture",
+      "generated_at": "2026-12-23T09:44:27.285197"
     }
   ],
-  "last_updated": "2026-12-23T01:56:10.964007"
+  "last_updated": "2026-12-23T09:44:27.285199"
 }
