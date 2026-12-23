@@ -20754,7 +20754,28 @@
       "transliteration": "La seva panxa fa panxolins quan té gana",
       "category": "Body Parts",
       "generated_at": "2026-12-22T17:22:42.831633"
+    },
+    {
+      "english": "Waves tap the shore, softly, again.",
+      "catalan": "Les onades toquen la costa suaument.",
+      "transliteration": "Les onades toquen la costa suaument.",
+      "category": "Nature",
+      "generated_at": "2026-12-23T01:56:10.963992"
+    },
+    {
+      "english": "I smell rain, before it starts.",
+      "catalan": "Faig olor de pluja, abans de començar.",
+      "transliteration": "Fai-g olor de pluja, abans de començar.",
+      "category": "Nature",
+      "generated_at": "2026-12-23T01:56:10.964003"
+    },
+    {
+      "english": "A bird circles overhead, calling out.",
+      "catalan": "Un ocell gira al damunt, cridant.",
+      "transliteration": "Un ocell gira al damunt, cridant.",
+      "category": "Nature",
+      "generated_at": "2026-12-23T01:56:10.964005"
     }
   ],
-  "last_updated": "2026-12-22T17:22:42.831635"
+  "last_updated": "2026-12-23T01:56:10.964007"
 }

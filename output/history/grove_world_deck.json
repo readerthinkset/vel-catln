@@ -1,6 +1,5 @@
 {
   "deck": [
-    "islands",
     "nightglow",
     "aurora",
     "tulips",
@@ -11,7 +10,6 @@
     "orchard"
   ],
   "recent": [
-    "autumn",
     "snow",
     "sunflower",
     "desert",
@@ -20,7 +18,8 @@
     "lavender",
     "jungle",
     "savanna",
-    "sakura"
+    "sakura",
+    "islands"
   ],
-  "updated": "2026-12-22T17:22:35.351052"
+  "updated": "2026-12-23T01:56:03.255818"
 }
