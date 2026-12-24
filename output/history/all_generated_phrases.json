@@ -20859,7 +20859,28 @@
       "transliteration": "A-vui, em bai-shen les es-pat-lles",
       "category": "Joy",
       "generated_at": "2026-12-24T10:00:12.055002"
+    },
+    {
+      "english": "Let’s do nothing, relax together today.",
+      "catalan": "Fem no-res, relaxem-nos junts avui.",
+      "transliteration": "Fem no-res, re-lak-sem junts a-vui.",
+      "category": "Holidays",
+      "generated_at": "2026-12-24T17:00:25.467547"
+    },
+    {
+      "english": "Take your time, enjoy the morning light.",
+      "catalan": "Tranquil, gaudeix de la llum del matí.",
+      "transliteration": "Tran-quil, gau-deix de la llum del ma-ti.",
+      "category": "Holidays",
+      "generated_at": "2026-12-24T17:00:25.467561"
+    },
+    {
+      "english": "We’re heading out, come with us.",
+      "catalan": "Anem cap enfora, vine amb nosaltres.",
+      "transliteration": "A-nem cap en-fora, vi-ne amb no-sal-tres.",
+      "category": "Holidays",
+      "generated_at": "2026-12-24T17:00:25.467563"
     }
   ],
-  "last_updated": "2026-12-24T10:00:12.055004"
+  "last_updated": "2026-12-24T17:00:25.467565"
 }
