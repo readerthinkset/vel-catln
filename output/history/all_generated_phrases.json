@@ -20817,7 +20817,28 @@
       "transliteration": "De-ma-na a-yu-da, tot-hom t’en-tén.",
       "category": "Inspiration",
       "generated_at": "2026-12-23T17:00:02.808353"
+    },
+    {
+      "english": "Can I have some bread, please?",
+      "catalan": "Em podeu donar pa, si us plau?",
+      "transliteration": "Em podeu donar pa, si us plau?",
+      "category": "Food",
+      "generated_at": "2026-12-24T02:10:50.479440"
+    },
+    {
+      "english": "I’ll take a coffee to go.",
+      "catalan": "Em poso un cafè per emportar.",
+      "transliteration": "Em poso un cafè per emportar.",
+      "category": "Food",
+      "generated_at": "2026-12-24T02:10:50.479453"
+    },
+    {
+      "english": "Is this soup homemade?",
+      "catalan": "Aquesta sopa és casolana?",
+      "transliteration": "Aquesta sopa és casolana?",
+      "category": "Food",
+      "generated_at": "2026-12-24T02:10:50.479455"
     }
   ],
-  "last_updated": "2026-12-23T17:00:02.808355"
+  "last_updated": "2026-12-24T02:10:50.479457"
 }
