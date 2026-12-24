@@ -20838,7 +20838,28 @@
       "transliteration": "Aquesta sopa és casolana?",
       "category": "Food",
       "generated_at": "2026-12-24T02:10:50.479455"
+    },
+    {
+      "english": "I let go, and smile.",
+      "catalan": "Deixo anar, i somric.",
+      "transliteration": "Dee-sho ah-nar, ee so-mrik",
+      "category": "Joy",
+      "generated_at": "2026-12-24T10:00:12.054985"
+    },
+    {
+      "english": "I notice the little good things.",
+      "catalan": "M’adono de les petites coses bones.",
+      "transliteration": "Ma-a-do-no de les pe-ti-tes ko-ses bo-nes",
+      "category": "Joy",
+      "generated_at": "2026-12-24T10:00:12.055000"
+    },
+    {
+      "english": "Today, my shoulders feel lighter.",
+      "catalan": "Avui, em baixen les espatlles.",
+      "transliteration": "A-vui, em bai-shen les es-pat-lles",
+      "category": "Joy",
+      "generated_at": "2026-12-24T10:00:12.055002"
     }
   ],
-  "last_updated": "2026-12-24T02:10:50.479457"
+  "last_updated": "2026-12-24T10:00:12.055004"
 }
