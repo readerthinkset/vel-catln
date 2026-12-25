@@ -20901,7 +20901,28 @@
       "transliteration": "Fem tres pa-ses, i des-prés pa-rem.",
       "category": "Numbers",
       "generated_at": "2026-12-25T02:04:36.490082"
+    },
+    {
+      "english": "It’s raining lightly, off and on.",
+      "catalan": "Plou suaument, de tant en tant.",
+      "transliteration": "Plou syavement, de tant en tant.",
+      "category": "Weather",
+      "generated_at": "2026-12-25T10:04:07.338541"
+    },
+    {
+      "english": "The sky darkens, something’s coming.",
+      "catalan": "El cel s’enfosqueix, ve alguna cosa.",
+      "transliteration": "El cel s’enfosqueix, ve alguna cosa.",
+      "category": "Weather",
+      "generated_at": "2026-12-25T10:04:07.338555"
+    },
+    {
+      "english": "My skin feels warm already.",
+      "catalan": "La meva pell ja se sent calenta.",
+      "transliteration": "La meva pell ja se sent calenta.",
+      "category": "Weather",
+      "generated_at": "2026-12-25T10:04:07.338556"
     }
   ],
-  "last_updated": "2026-12-25T02:04:36.490084"
+  "last_updated": "2026-12-25T10:04:07.338558"
 }
