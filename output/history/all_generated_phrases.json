@@ -20880,7 +20880,28 @@
       "transliteration": "A-nem cap en-fora, vi-ne amb no-sal-tres.",
       "category": "Holidays",
       "generated_at": "2026-12-24T17:00:25.467563"
+    },
+    {
+      "english": "I need one more minute, please.",
+      "catalan": "Em cal un minut més, si us plau.",
+      "transliteration": "Em cal un mi-nut més, si us plau.",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T02:04:36.490065"
+    },
+    {
+      "english": "We have two tickets, so you can join.",
+      "catalan": "Tenim dos bitllets, així que vine.",
+      "transliteration": "Te-nim dos bit-llets, ai-xí que vine.",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T02:04:36.490080"
+    },
+    {
+      "english": "Let’s take three steps, then stop.",
+      "catalan": "Fem tres passes, i després parem.",
+      "transliteration": "Fem tres pa-ses, i des-prés pa-rem.",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T02:04:36.490082"
     }
   ],
-  "last_updated": "2026-12-24T17:00:25.467565"
+  "last_updated": "2026-12-25T02:04:36.490084"
 }
