@@ -20922,7 +20922,28 @@
       "transliteration": "La meva pell ja se sent calenta.",
       "category": "Weather",
       "generated_at": "2026-12-25T10:04:07.338556"
+    },
+    {
+      "english": "Understand me, I’m still learning Catalan.",
+      "catalan": "Entén-me, encara estic aprenent català.",
+      "transliteration": "En-TEN-me, en-ka-ra es-tic a-pren-ent ca-talà",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T17:00:38.088119"
+    },
+    {
+      "english": "Practice one phrase, and use it today.",
+      "catalan": "Practica una frase, i fes-la servir avui.",
+      "transliteration": "Prah-TEE-ka u-na FRA-se, i fes-la ser-VIR a-VUI",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T17:00:38.088134"
+    },
+    {
+      "english": "Say it with me, just this once.",
+      "catalan": "Digues-ho amb mi, només aquest cop.",
+      "transliteration": "Di-JES-ho amb mi, NO-més a-QUEST kop",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T17:00:38.088135"
     }
   ],
-  "last_updated": "2026-12-25T10:04:07.338558"
+  "last_updated": "2026-12-25T17:00:38.088137"
 }
