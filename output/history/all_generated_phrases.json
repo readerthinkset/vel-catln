@@ -20943,7 +20943,28 @@
       "transliteration": "Di-JES-ho amb mi, NO-més a-QUEST kop",
       "category": "Purpose",
       "generated_at": "2026-12-25T17:00:38.088135"
+    },
+    {
+      "english": "Thank you for your help, really.",
+      "catalan": "Gràcies per la teva ajuda, de veritat.",
+      "transliteration": "Gra-ci-es per la te-va a-ju-da, de ve-ri-tat.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T01:59:15.576642"
+    },
+    {
+      "english": "I’m grateful, your support means a lot.",
+      "catalan": "Estic agraït, el teu suport em fa molt.",
+      "transliteration": "Es-tic a-gra-ït, el teu su-port em fa molt.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T01:59:15.576655"
+    },
+    {
+      "english": "Thanks, you always make me feel safe.",
+      "catalan": "Gràcies, sempre em fas sentir segur.",
+      "transliteration": "Gra-ci-es, sem-pre em fas sen-tir se-gur.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T01:59:15.576657"
     }
   ],
-  "last_updated": "2026-12-25T17:00:38.088137"
+  "last_updated": "2026-12-26T01:59:15.576659"
 }
