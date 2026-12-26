@@ -20964,7 +20964,28 @@
       "transliteration": "Gra-ci-es, sem-pre em fas sen-tir se-gur.",
       "category": "Gratitude",
       "generated_at": "2026-12-26T01:59:15.576657"
+    },
+    {
+      "english": "I’ll follow up with you tomorrow.",
+      "catalan": "Et faré un seguiment demà.",
+      "transliteration": "Et faré un seguiMENT deMA",
+      "category": "Work",
+      "generated_at": "2026-12-26T09:37:43.608070"
+    },
+    {
+      "english": "Could you send me the draft?",
+      "catalan": "Em podries enviar l’esborrany?",
+      "transliteration": "Em podries enVIar l’esBORraNÍ",
+      "category": "Work",
+      "generated_at": "2026-12-26T09:37:43.608093"
+    },
+    {
+      "english": "Let’s sync up before the meeting.",
+      "catalan": "Fem una trobada abans de la reunió.",
+      "transliteration": "Fem u-na TROba-da aNTeS de la reuNIÓ",
+      "category": "Work",
+      "generated_at": "2026-12-26T09:37:43.608096"
     }
   ],
-  "last_updated": "2026-12-26T01:59:15.576659"
+  "last_updated": "2026-12-26T09:37:43.608098"
 }
