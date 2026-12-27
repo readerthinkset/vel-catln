@@ -21048,7 +21048,28 @@
       "transliteration": "Em pots escriure-ho a la pissarra?",
       "category": "Education",
       "generated_at": "2026-12-27T09:59:14.053907"
+    },
+    {
+      "english": "This lipstick red looks bold today.",
+      "catalan": "Aquest vermell de llavis fa molt de valent.",
+      "transliteration": "Aquest vermell de llavis fa molt de valent",
+      "category": "Colors",
+      "generated_at": "2026-12-27T16:46:50.069830"
+    },
+    {
+      "english": "The sky is a gentle pastel blue.",
+      "catalan": "El cel és un blau pastís i suau.",
+      "transliteration": "El cel és un blau pastís i suau",
+      "category": "Colors",
+      "generated_at": "2026-12-27T16:46:50.069848"
+    },
+    {
+      "english": "That soft lavender feels calm and light.",
+      "catalan": "Aquell lila suau em sembla tranquil.",
+      "transliteration": "Aquell lila suau em sembla tranquil",
+      "category": "Colors",
+      "generated_at": "2026-12-27T16:46:50.069850"
     }
   ],
-  "last_updated": "2026-12-27T09:59:14.053909"
+  "last_updated": "2026-12-27T16:46:50.069851"
 }
