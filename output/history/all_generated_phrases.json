@@ -21027,7 +21027,28 @@
       "transliteration": "Kuyda’t, d’acord?",
       "category": "Kindness",
       "generated_at": "2026-12-27T01:09:45.711296"
+    },
+    {
+      "english": "Where is the library in town?",
+      "catalan": "On és la biblioteca, per aquí?",
+      "transliteration": "On és la bibliotèca, per aquí?",
+      "category": "Education",
+      "generated_at": "2026-12-27T09:59:14.053892"
+    },
+    {
+      "english": "I study better with short breaks.",
+      "catalan": "Estudio millor amb pauses curtes.",
+      "transliteration": "Estudio millor amb pauses curtes.",
+      "category": "Education",
+      "generated_at": "2026-12-27T09:59:14.053905"
+    },
+    {
+      "english": "Could you write it on the board?",
+      "catalan": "Em pots escriure-ho a la pissarra?",
+      "transliteration": "Em pots escriure-ho a la pissarra?",
+      "category": "Education",
+      "generated_at": "2026-12-27T09:59:14.053907"
     }
   ],
-  "last_updated": "2026-12-27T01:09:45.711298"
+  "last_updated": "2026-12-27T09:59:14.053909"
 }
