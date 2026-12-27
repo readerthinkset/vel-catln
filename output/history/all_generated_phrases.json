@@ -21006,7 +21006,28 @@
       "transliteration": "Tria aliments a la planxa sovint",
       "category": "Health",
       "generated_at": "2026-12-26T16:00:06.762570"
+    },
+    {
+      "english": "You did the right thing, truly.",
+      "catalan": "Has fet el correcte, de veritat.",
+      "transliteration": "Has fet el correkte, de veritat.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T01:09:45.711277"
+    },
+    {
+      "english": "I’m listening, go on, please.",
+      "catalan": "T’escolto, segueix, si us plau.",
+      "transliteration": "Tescolto, segueix, si us plau.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T01:09:45.711294"
+    },
+    {
+      "english": "Take care of yourself, okay?",
+      "catalan": "Cuida’t, d’acord?",
+      "transliteration": "Kuyda’t, d’acord?",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T01:09:45.711296"
     }
   ],
-  "last_updated": "2026-12-26T16:00:06.762572"
+  "last_updated": "2026-12-27T01:09:45.711298"
 }
