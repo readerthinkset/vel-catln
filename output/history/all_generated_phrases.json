@@ -21153,7 +21153,28 @@
       "transliteration": "Hem construït una cosa real junts.",
       "category": "Relationships",
       "generated_at": "2026-12-29T04:06:44.860683"
+    },
+    {
+      "english": "You can do this, right now.",
+      "catalan": "Ho pots fer, ara mateix.",
+      "transliteration": "Ho pots fer, ara mateix.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T10:40:37.375606"
+    },
+    {
+      "english": "Even nervous, you still move forward.",
+      "catalan": "Encara que tinguis nervis, continua endavant.",
+      "transliteration": "Encara que tinguis nervis, continua endavant.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T10:40:37.375617"
+    },
+    {
+      "english": "Say yes, and let fear fade.",
+      "catalan": "Digues que sí, i que marxi la por.",
+      "transliteration": "Digues que sí, i que marxi la por.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T10:40:37.375619"
     }
   ],
-  "last_updated": "2026-12-29T04:06:44.860685"
+  "last_updated": "2026-12-29T10:40:37.375621"
 }
