@@ -21237,7 +21237,28 @@
       "transliteration": "Dei-xa que els ulls es re-la-xin, un mo-ment.",
       "category": "Mindfulness",
       "generated_at": "2026-12-30T10:29:33.274327"
+    },
+    {
+      "english": "Great job, keep going, you’re learning.",
+      "catalan": "Molt bé, continua, estàs aprenent.",
+      "transliteration": "Molt be, continua, estàs aprenent",
+      "category": "Success",
+      "generated_at": "2026-12-30T17:26:43.964514"
+    },
+    {
+      "english": "Nice try, say it again, slowly.",
+      "catalan": "Bon intent, torna-ho a dir, a poc a poc.",
+      "transliteration": "Bon intent, torna-ho a dir, a poc a poc",
+      "category": "Success",
+      "generated_at": "2026-12-30T17:26:43.964528"
+    },
+    {
+      "english": "You’re getting it, keep your confidence.",
+      "catalan": "Ho estàs agafant, mantén la confiança.",
+      "transliteration": "Ho estàs agafant, mantén la confiança",
+      "category": "Success",
+      "generated_at": "2026-12-30T17:26:43.964530"
     }
   ],
-  "last_updated": "2026-12-30T10:29:33.274328"
+  "last_updated": "2026-12-30T17:26:43.964531"
 }
