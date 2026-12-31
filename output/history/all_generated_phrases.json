@@ -21279,7 +21279,28 @@
       "transliteration": "A-kues-ta sa-ma-re-ta fa bo-na o-ror, de ve-ri-tat.",
       "category": "Clothes",
       "generated_at": "2026-12-31T02:51:13.786224"
+    },
+    {
+      "english": "Keep going, even when it feels awkward.",
+      "catalan": "Segueix, encara que soni una mica estrany.",
+      "transliteration": "Ségueix, encara que soni una mica estrany.",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T10:27:49.342850"
+    },
+    {
+      "english": "Warm up first, then speak with confidence.",
+      "catalan": "Escalfa't primer, i parla amb confiança.",
+      "transliteration": "Eskalfa't primer, i parla amb konfiansa.",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T10:27:49.342862"
+    },
+    {
+      "english": "Your accent will improve, sentence by sentence.",
+      "catalan": "L'accent millorarà, frase per frase.",
+      "transliteration": "L'aksent mil·lòrarà, frase per frase.",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T10:27:49.342863"
     }
   ],
-  "last_updated": "2026-12-31T02:51:13.786226"
+  "last_updated": "2026-12-31T10:27:49.342864"
 }
