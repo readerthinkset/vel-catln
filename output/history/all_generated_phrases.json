@@ -21258,7 +21258,28 @@
       "transliteration": "Ho estàs agafant, mantén la confiança",
       "category": "Success",
       "generated_at": "2026-12-30T17:26:43.964530"
+    },
+    {
+      "english": "I need a smaller size, please.",
+      "catalan": "Necessito una mida més petita, si us plau.",
+      "transliteration": "Nə-sə-si-tə o-na mi-də més pe-ti-ta, si us plau.",
+      "category": "Clothes",
+      "generated_at": "2026-12-31T02:51:13.786210"
+    },
+    {
+      "english": "Where are the socks from?",
+      "catalan": "D'on són aquests mitjons?",
+      "transliteration": "Don son a-ques-tz mït-jons?",
+      "category": "Clothes",
+      "generated_at": "2026-12-31T02:51:13.786222"
+    },
+    {
+      "english": "This T-shirt smells fresh, honestly.",
+      "catalan": "Aquesta samarreta fa bona olor, de veritat.",
+      "transliteration": "A-kues-ta sa-ma-re-ta fa bo-na o-ror, de ve-ri-tat.",
+      "category": "Clothes",
+      "generated_at": "2026-12-31T02:51:13.786224"
     }
   ],
-  "last_updated": "2026-12-30T17:26:43.964531"
+  "last_updated": "2026-12-31T02:51:13.786226"
 }
