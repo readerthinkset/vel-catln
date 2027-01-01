@@ -21363,7 +21363,28 @@
       "transliteration": "VES REK-te, no fa-KIS VOOL-tes",
       "category": "Directions",
       "generated_at": "2027-01-01T10:51:54.903777"
+    },
+    {
+      "english": "Fire! Is there someone inside?",
+      "catalan": "Foc! Hi ha algú dins?",
+      "transliteration": "Fok! Hi ha algú dins?",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T17:54:16.223383"
+    },
+    {
+      "english": "Help, my head is spinning.",
+      "catalan": "Ajuda, em gira el cap.",
+      "transliteration": "Ayúda, em gira el kap.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T17:54:16.223395"
+    },
+    {
+      "english": "Call the police, please. It's urgent.",
+      "catalan": "Truqui a la policia, si us plau.",
+      "transliteration": "Truki a la poliçia, si us plau.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T17:54:16.223396"
     }
   ],
-  "last_updated": "2027-01-01T10:51:54.903779"
+  "last_updated": "2027-01-01T17:54:16.223398"
 }
