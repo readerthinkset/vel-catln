@@ -21342,7 +21342,28 @@
       "transliteration": "Si-gues PA-ci-ent, a-vi-at ho VEu-ra-s",
       "category": "Patience",
       "generated_at": "2027-01-01T02:22:51.471416"
+    },
+    {
+      "english": "Start here, then walk forward.",
+      "catalan": "Comença aquí, i segueix endavant.",
+      "transliteration": "Ku-MEN-sa a-kee, ee se-GU-EIX en-dan-VAINT",
+      "category": "Directions",
+      "generated_at": "2027-01-01T10:51:54.903755"
+    },
+    {
+      "english": "Turn right at the next corner.",
+      "catalan": "Gira a la dreta, a la cantonada.",
+      "transliteration": "GI-ra a la DRE-ta, a la kan-to-NA-da",
+      "category": "Directions",
+      "generated_at": "2027-01-01T10:51:54.903775"
+    },
+    {
+      "english": "Go straight, don’t take any detours.",
+      "catalan": "Ves recte, no facis voltes.",
+      "transliteration": "VES REK-te, no fa-KIS VOOL-tes",
+      "category": "Directions",
+      "generated_at": "2027-01-01T10:51:54.903777"
     }
   ],
-  "last_updated": "2027-01-01T02:22:51.471418"
+  "last_updated": "2027-01-01T10:51:54.903779"
 }
