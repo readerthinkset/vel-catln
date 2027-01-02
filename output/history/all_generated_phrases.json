@@ -21426,7 +21426,28 @@
       "transliteration": "El meu fill, el meu petit explorador.",
       "category": "Family Terms",
       "generated_at": "2027-01-02T10:04:26.613986"
+    },
+    {
+      "english": "Good evening! Where can I park?",
+      "catalan": "Bona tarda! On puc aparcar?",
+      "transliteration": "Bo-na tar-da! On pu-uk a-par-car?",
+      "category": "Travel",
+      "generated_at": "2027-01-02T16:45:13.636151"
+    },
+    {
+      "english": "Sorry, I’m lost. Can you help?",
+      "catalan": "Perdona, estic perdut. Em pots ajudar?",
+      "transliteration": "Per-do-na, es-tic per-dut. Em pots a-ju-dar?",
+      "category": "Travel",
+      "generated_at": "2027-01-02T16:45:13.636162"
+    },
+    {
+      "english": "Do you have a room for tonight?",
+      "catalan": "Teniu una habitació per a aquesta nit?",
+      "transliteration": "Te-niu u-na ha-bi-ta-ció per a a-ques-ta nit?",
+      "category": "Travel",
+      "generated_at": "2027-01-02T16:45:13.636164"
     }
   ],
-  "last_updated": "2027-01-02T10:04:26.613988"
+  "last_updated": "2027-01-02T16:45:13.636167"
 }
