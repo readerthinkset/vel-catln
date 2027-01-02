@@ -21384,7 +21384,28 @@
       "transliteration": "Truki a la poliçia, si us plau.",
       "category": "Emergency",
       "generated_at": "2027-01-01T17:54:16.223396"
+    },
+    {
+      "english": "Keep pushing, you learn by doing.",
+      "catalan": "Segueix endavant, aprens fent-ho.",
+      "transliteration": "Seguesh endavant, aprens fent-ho",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T02:23:43.870477"
+    },
+    {
+      "english": "Stay patient, it takes time to land.",
+      "catalan": "Sigues pacient, necessita temps.",
+      "transliteration": "Sigues pacient, necessita temps",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T02:23:43.870494"
+    },
+    {
+      "english": "Even small progress counts, today matters.",
+      "catalan": "Els petits avanços compten, avui sí.",
+      "transliteration": "Els petits avanços compten, avui si",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T02:23:43.870495"
     }
   ],
-  "last_updated": "2027-01-01T17:54:16.223398"
+  "last_updated": "2027-01-02T02:23:43.870497"
 }
